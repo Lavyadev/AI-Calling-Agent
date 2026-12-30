@@ -43,8 +43,8 @@ An AI-powered voice agent system for automated patient feedback collection via p
 ### Quickstart
 
 ```bash
-git clone https://github.com/shryesth/ai-voice-agent.git
-cd ai-voice-agent
+git clone https://github.com/Lavyadev/AI-Calling-Agent.git
+cd AI-Calling-Agent
 cp config/.env.local.example config/.env.local
 # Edit config/.env.local with your credentials
 docker compose -f docker-compose.dev.yml up
