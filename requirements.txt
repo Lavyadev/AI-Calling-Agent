@@ -1,0 +1,56 @@
+# FastAPI Framework
+fastapi==0.128.0
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# MongoDB ODM
+beanie==2.0.1
+
+# Pydantic Settings & Validation
+pydantic-settings>=2.0.0
+email-validator>=2.0.0
+
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.1
+
+# Async Task Queue
+celery==5.4.0
+redis==5.2.1
+
+# Voice Pipeline (Pipecat v0.0.100)
+pipecat-ai==0.0.100
+pipecat-ai-flows==0.0.22
+
+# Twilio Integration
+twilio==9.5.0
+
+# S3/MinIO Storage
+boto3==1.42.30
+
+# HTTP Client
+httpx==0.28.1
+
+# Audio Processing (for recording splitting)
+pydub==0.25.1
+
+# Testing
+pytest==9.0.2
+pytest-asyncio==1.3.0
+pytest-cov==7.0.0
+pytest-mock==3.15.1
+
+# Monitoring & Observability
+prometheus-client==0.21.1
+structlog==24.4.0
+
+# Development Tools
+python-dotenv==1.0.1
+black==24.10.0
+ruff==0.9.1
+mypy==1.14.1
+
+# Additional async utilities
+aioredis==2.0.1

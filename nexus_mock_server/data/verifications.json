@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "id": 25,
+      "status": 2,
+      "canBeChanged": false,
+      "contactClientSptId": "000181953",
+      "contactName": "ROSE LUCIE CADET",
+      "contactGender": "F\u00c3\u00a9minin",
+      "contactPhone": "+917658055697",
+      "contactPhones": [
+        "+917658055697",
+        "+917658055697"
+      ],
+      "contactPhoneOwnerName": null,
+      "eventInfo": {
+        "eventDate": "2026-01-05",
+        "eventFacility": "CAL Grande Riviere du Nord",
+        "eventType": "Maternit\u00c3\u00a9",
+        "attributes": [
+          {
+            "name": "Professionnel de sant\u00c3\u00a9",
+            "value": "Infirmi\u00c3\u00a8re"
+          },
+          {
+            "name": "Type d'accouchement",
+            "value": "Physiologique"
+          }
+        ],
+        "vaccineDoses": [],
+        "sptDocumentIds": [
+          {
+            "name": "DX-788928",
+            "url": "",
+            "image": ""
+          }
+        ]
+      },
+      "recordingUrl": null,
+      "isVisitConfirmed": null
+    }
+  ],
+  "total": 1,
+  "page": 1,
+  "page_size": 50,
+  "pages": 1,
+  "has_next": false,
+  "has_previous": false
+}

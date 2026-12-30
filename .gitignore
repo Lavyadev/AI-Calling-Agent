@@ -1,0 +1,247 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# OS-specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# FastAPI specific
+*.db
+*.sqlite
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~.nib
+.claude
+.specify
+CLAUDE.md
+
+
+# Application specific
+backups/
+logs/
+*.log
+
+# Environment configuration (new structure)
+# Actual config files with secrets (gitignored)
+config/.env.local
+config/.env.uat
+config/.env.prod
+
+# Keep these tracked (templates without secrets):
+# config/.env.base
+# config/.env.uat.example
+# config/.env.prod.example
+# config/README.md
+
+# Legacy env file patterns (safeguard against accidental commits)
+.env.local
+.env.*.local
+
+# Docker volumes and data
+docker_volumes/
+.docker/
+
+# Audio/Media files (recordings, transcripts)
+*.wav
+*.mp3
+*.m4a
+*.ogg
+recordings/
+audio_files/
+
+# MinIO/S3 related
+minio_data/
+.minio/
+
+# Celery and Redis
+celery_results/
+*.rdb
+
+# Generated files
+*.generated.py
+.pipecat_cache/
+
+# Database backups and dumps
+*.dump
+*.sql
+*.bak
+db_backups/
+
+# Old/Legacy project directories
+old_project_config*/
+
+# Node modules (if any frontend build tools are used)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Pytest cache and reports
+.pytest_cache/
+test_results/
+junit.xml
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+
+# IDE specific (additional)
+*.code-workspace
+.venv.bak/
+
+# Temporary/Generated
+*.pickle
+*.pkl
+__pycache__/
+.DS_Store
